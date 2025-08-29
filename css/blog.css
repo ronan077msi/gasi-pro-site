@@ -1,0 +1,128 @@
+.navbar {
+  background-color: #081F5C ;
+}
+.navbar-toggler-icon{
+
+}
+.navbar-nav .nav-item {
+  margin-right: 20px; 
+}
+.navbar-brand img {
+  width: 150px;
+  height: auto;
+}
+.navbar-nav .nav-link {
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+}
+.navbar-nav .nav-link:active,
+.navbar-nav .nav-link.active {
+  color: #081F5C !important; }
+  .navbar .nav-link {
+    color:white !important;
+  }
+  .navbar .nav-link:hover {
+    color: #FFD700  !important;
+  }
+  .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=UTF8,<svg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'><path stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/></svg>") !important;
+  }
+  .navbar-toggler {
+    border-color: white !important; 
+  }
+  .navbar-toggler:focus,
+  .navbar-toggler:hover {
+    box-shadow: 0 0 0 0.25rem rgba(255, 255, 255, 0.5) !important; /* Halo blanc forcé */
+  }
+
+  @media (max-width: 768px) {
+  #servicesCarousel .row.g-4 {
+    flex-direction: column;
+  }
+  #servicesCarousel .col-md-4 {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+  #servicesCarousel .row.g-4 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+  }
+
+  #servicesCarousel .col-md-4 {
+    display: flex;
+    flex: 1;
+    margin-bottom: 20px;
+  }
+  #servicesCarousel .carousel-control-prev,
+  #servicesCarousel .carousel-control-next {
+    width: 5%;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 0 10px 10px 0;
+  }
+
+  #servicesCarousel .carousel-control-prev {
+    border-radius: 10px 0 0 10px;
+  }
+
+  #servicesCarousel .carousel-control-prev-icon,
+  #servicesCarousel .carousel-control-next-icon {
+    background-color: #2c3e50;
+    border-radius: 50%;
+    width: 2rem;
+    height: 2rem;
+  }
+  @media (max-width: 768px) {
+    .carousel-caption {
+      font-size: 14px;
+      bottom: 10px;
+      padding: 5px 10px;
+      background: rgba(0,0,0,0.4);
+      border-radius: 8px;
+    }
+    .carousel-caption h3,
+    .carousel-caption h5 {
+      font-size: 16px;
+    }
+    .carousel-caption p {
+      font-size: 12px;
+    }
+  }
+   .carousel.slide {
+    max-height: 650px; 
+    overflow: hidden; 
+  }
+
+  .carousel-inner {
+    height: 100%; 
+  }
+
+  .carousel-item {
+    height: 100%;
+    position: relative; }
+
+    .carousel-item img {
+      width: 100%; /* Image prend toute la largeur */
+      height: 100%; /* Image respecte la hauteur du carrousel */
+      object-fit: cover; /* Redimensionne l'image pour couvrir sans déformer */
+    }
+
+    /* Mobile : Ajuster la hauteur pour les petits écrans */
+    @media (max-width: 767px) {
+      .carousel.slide {
+        max-height: 250px; 
+      }
+    }
+    /* Mobile : Ajuster la hauteur du carrousel et le bouton */
+    @media (max-width: 767px) {
+      .carousel.slide {
+        max-height: 250px; /* Hauteur réduite pour mobile */
+      }
+    }
+    .carousel-item .explore-btn {
+      padding: 8px 15px; 
+      font-size: 0.9rem; 
+      bottom: 15px; 
+    }
+  }
